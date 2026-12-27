@@ -1,11 +1,11 @@
-# 猎聘增量抓取日报 - 20261226
+# 猎聘增量抓取日报 - 20261227
 
 - 当前命中岗位数：94
 - 今日首次发现岗位数：0
 - 相对昨日新增岗位数：0
 - 今日更新岗位数：1
-- 近14天更新岗位数：27
-- 抓取页数：25
+- 近14天更新岗位数：26
+- 抓取页数：22
 
 ## 已抓取页面
 - https://www.liepin.com/zpneironganquan/
@@ -15,9 +15,6 @@
 - https://www.liepin.com/zpneironganquan/pn4/
 - https://www.liepin.com/zpneironganquanyunying/
 - https://www.liepin.com/zpneironganquanyunying/pn1/
-- https://www.liepin.com/zpneironganquanyunying/pn2/
-- https://www.liepin.com/zpneironganquanyunying/pn3/
-- https://www.liepin.com/zpneironganquanyunying/pn4/
 - https://www.liepin.com/zpfengkong/
 - https://www.liepin.com/zpfengkong/pn1/
 - https://www.liepin.com/zpfengkong/pn2/
@@ -38,7 +35,7 @@
 - 今天相对昨天没有新增进入快照的目标岗位。
 
 ## 近14天更新
-- 美团 | 机构风险运营 | 上海-长白新村 | 30-55k·16薪 | 今日更新 | https://www.liepin.com/job/1985987193.shtml
+- 美团 | 机构风险运营 | 上海 | 30-55k·16薪 | 今日更新 | https://www.liepin.com/job/1985987193.shtml
 - 字节跳动 | 抖音账号治理策略运营（账号行为风控） - 抖音社区治理 | 余杭区 | 20-40k·15薪 | 12月25日更新 | https://www.liepin.com/job/1986206743.shtml
 - 德联易控 | 风控产品运营支持 | 北京-呼家楼 | 12-17k | 12月25日更新 | https://www.liepin.com/job/1984870171.shtml
 - 某深圳大型互联网公司 | 美股风控运营（夜班） | 北京 | 80-110k·17薪 | 12月25日更新 | https://www.liepin.com/a/80811221.shtml
@@ -61,7 +58,6 @@
 - 阿里巴巴集团 | 商品治理能力运营-杭州-内容安全 | 余杭区 | 25-45k·16薪 | 12月14日更新 | https://www.liepin.com/job/1980654619.shtml
 - 阿里巴巴集团 | 淘宝-直播商品风险管控-风险策略运营 | 余杭区 | 20-40k·16薪 | 12月14日更新 | https://www.liepin.com/job/1986396867.shtml
 - 阿里巴巴集团 | 飞猪-风控运营实习生-杭州 | 杭州 | 10-20k | 12月14日更新 | https://www.liepin.com/job/1987125929.shtml
-- 阿里巴巴集团 | 集团安全部-高级安全工程师/安全专家-AI安全工程与风险运营 | 杭州 | 10-20k | 12月14日更新 | https://www.liepin.com/job/1984853823.shtml
 - 阿里巴巴集团 | AI研发工程师-内容安全智能运营 | 余杭区 | 25-55k·16薪 | 12月14日更新 | https://www.liepin.com/job/1985994237.shtml
 - 阿里巴巴集团 | 集团安全部-AI研发工程师-内容安全智能运营 | 杭州 | 10-20k | 12月14日更新 | https://www.liepin.com/job/1984841701.shtml
 - 字节跳动 | 风险线索挖掘运营 | 北京-慈云寺 | 20-40k·15薪 | 12月14日更新 | https://www.liepin.com/job/1987212249.shtml
