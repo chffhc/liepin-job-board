@@ -1,0 +1,54 @@
+# 猎聘增量抓取日报 - 20270102
+
+- 当前命中岗位数：88
+- 今日首次发现岗位数：0
+- 相对昨日新增岗位数：0
+- 今日更新岗位数：1
+- 近14天更新岗位数：14
+- 抓取页数：25
+
+## 已抓取页面
+- https://www.liepin.com/zpneironganquan/
+- https://www.liepin.com/zpneironganquan/pn1/
+- https://www.liepin.com/zpneironganquan/pn2/
+- https://www.liepin.com/zpneironganquan/pn3/
+- https://www.liepin.com/zpneironganquan/pn4/
+- https://www.liepin.com/zpneironganquanyunying/
+- https://www.liepin.com/zpneironganquanyunying/pn1/
+- https://www.liepin.com/zpneironganquanyunying/pn2/
+- https://www.liepin.com/zpneironganquanyunying/pn3/
+- https://www.liepin.com/zpneironganquanyunying/pn4/
+- https://www.liepin.com/zpfengkong/
+- https://www.liepin.com/zpfengkong/pn1/
+- https://www.liepin.com/zpfengkong/pn2/
+- https://www.liepin.com/zpfengkong/pn3/
+- https://www.liepin.com/zpfengkong/pn4/
+- https://www.liepin.com/zpfengkongyunying/
+- https://www.liepin.com/zpfengkongyunying/pn1/
+- https://www.liepin.com/zpfengkongyunying/pn2/
+- https://www.liepin.com/zpfengkongyunying/pn3/
+- https://www.liepin.com/zpfengkongyunying/pn4/
+- https://www.liepin.com/zpfengxianyunying/
+- https://www.liepin.com/zpfengxianyunying/pn1/
+- https://www.liepin.com/zpfengxianyunying/pn2/
+- https://www.liepin.com/zpfengxianyunying/pn3/
+- https://www.liepin.com/zpfengxianyunying/pn4/
+
+## 相对昨日新增
+- 今天相对昨天没有新增进入快照的目标岗位。
+
+## 近14天更新
+- 美团 | 机构风险运营 | 上海 | 30-55k·16薪 | 今日更新 | https://www.liepin.com/job/1985987193.shtml
+- 某深圳大型互联网公司 | 美股风控运营（夜班） | 北京 | 80-110k·17薪 | 12月31日更新 | https://www.liepin.com/a/80811221.shtml
+- 字节跳动 | 内容安全治理策略运营（IM方向） - 抖音社区治理 | 海淀区 | 20-40k·15薪 | 12月30日更新 | https://www.liepin.com/job/1986292861.shtml
+- 字节跳动 | 抖音账号治理策略运营（账号行为风控） - 抖音社区治理 | 余杭区 | 20-40k·15薪 | 12月30日更新 | https://www.liepin.com/job/1986206743.shtml
+- 字节跳动 | 风险运营 | 北京-慈云寺 | 20-40k·15薪 | 12月30日更新 | https://www.liepin.com/job/1976120531.shtml
+- 阿里巴巴集团 | 集团安全部-智能体安全运营-Harness风险治理 | 杭州 | 10-20k | 12月30日更新 | https://www.liepin.com/job/1985695581.shtml
+- 字节跳动 | 内容安全运营-红果短剧 | 北京-大钟寺 | 20-40k·15薪 | 12月30日更新 | https://www.liepin.com/job/1987632751.shtml
+- 上海聚均科技有限公司 | 运营风控岗 | 上海-联洋 | 15-30k | 12月30日更新 | https://www.liepin.com/job/1980561157.shtml
+- 字节跳动 | 金融风控运营-国际支付 | 朝阳区 | 30-50k·15薪 | 12月28日更新 | https://www.liepin.com/job/1977420429.shtml
+- 阿里巴巴集团 | 阿里控股-风险管理-协查运营 | 杭州 | 10-20k | 12月24日更新 | https://www.liepin.com/job/1987425363.shtml
+- 字节跳动 | 风控策略分析与评估 | 北京-慈云寺 | 30-60k·15薪 | 12月22日更新 | https://www.liepin.com/job/1987493331.shtml
+- 阿里巴巴集团 | 淘宝平台事业部-资质合规运营-内容安全 | 杭州 | 30-50k | 12月21日更新 | https://www.liepin.com/job/1987471341.shtml
+- 阿里巴巴集团 | 淘宝平台事业部-资质合规运营-内容安全 | 杭州 | 30-50k | 12月21日更新 | https://www.liepin.com/job/1987471339.shtml
+- 拼多多集团-PDD | 内容策略运营（内容安全方向） | 长宁区 | 15-30k·16薪 | 12月20日更新 | https://www.liepin.com/job/1987398255.shtml
